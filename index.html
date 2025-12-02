@@ -1,21 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todo List</title>
+    <title>To-Do List Profissional</title>
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
-    <h1>Lista de lojas</h1>
-
-    <ul id="lista">
-        
-    </ul>
-    
-    <label>Adicione uma tarefa</label>
-    <input type="text" id="novaTarefa">
-    <button onclick="enviartarefa()">Criar</button>
-
-    <script src="script.js"></script>
+    <div class="container">
+        <h1>Minha Lista de Tarefas</h1>
+        <div class="input-container">
+            <input type="text" id="novaTarefa" placeholder="Adicionar nova tarefa..." aria-label="Nova Tarefa">
+            <button id="adicionarBtn" aria-label="Adicionar Tarefa">Adicionar</button>
+        </div>
+        <ul id="lista">
+          
+        </ul>
+    </div>
+    <script src="script.js"></script> 
 </body>
 </html>
+
+
